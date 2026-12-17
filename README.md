@@ -23,7 +23,7 @@
 
 ## 🚀 About Me
 
-I'm a Software Engineering student at Carleton University and an Automation Specialist Intern at Kinaxis, where I build internal automation tools and AI-powered workflows.
+I'm a 4th year Software Engineering student at Carleton University and interning at Kinaxis as a software engineer, where I'm building enterprise software for the Design and Solution Development team.
 
 Before Kinaxis, I spent 12 months as a Software Developer Co-op on Ciena's Waveserver Platform team, working on optical networking software across command-line features, backend services, and hardware integration.
 
