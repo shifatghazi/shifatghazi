@@ -10,6 +10,8 @@
     <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&amp;logo=linkedin" alt="LinkedIn" />
   </a>
 </p>
+
+<p align="center">
   <img src="https://visitor-badge.laobi.icu/badge?page_id=shifatghazi.shifatghazi" alt="visitors" />
 </p>
 
