@@ -10,17 +10,6 @@
     <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&amp;logo=linkedin" alt="LinkedIn" />
   </a>
 </p>
-
-<p align="center">
-  <a href="https://shifatghazi.com">
-    <img src="https://img.shields.io/badge/PORTFOLIO-black?style=for-the-badge" alt="Portfolio" />
-  </a>
-  <a href="https://linkedin.com/in/shifat-ghazi">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&amp;logo=linkedin" alt="LinkedIn" />
-  </a>
-</p>
-
-<p align="center">
   <img src="https://visitor-badge.laobi.icu/badge?page_id=shifatghazi.shifatghazi" alt="visitors" />
 </p>
 
